@@ -178,7 +178,7 @@ Before running the project, make sure you have:
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/A-Naveen989/Password-Entropy-Analyzer.git
 ```
 
 Navigate into the project directory:
@@ -187,7 +187,7 @@ Navigate into the project directory:
 cd Password-Entropy-Analyzer
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual repository URL.
+Replace `https://github.com/A-Naveen989/Password-Entropy-Analyzer.git` with your actual repository URL.
 
 ### Step 2: Create a virtual environment
 
