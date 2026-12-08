@@ -453,8 +453,6 @@ It combines Python-based data processing with a browser-based dashboard to make 
 
 ## 📄 License
 
-No license has currently been added to this repository. Add an appropriate `LICENSE` file before granting others permission to reuse or distribute the project.
-
 ---
 
 **Password Entropy Analyzer**  
